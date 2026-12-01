@@ -1,0 +1,2 @@
+<body style="margin:0;background:#888"><iframe id=f src="/" style="width:390px;height:1180px;border:0;background:#fff;display:block"></iframe>
+<script>f.onload=()=>{const d=f.contentDocument;let bad=0;d.querySelectorAll('body *').forEach(e=>{if(e.closest('.tw')&&!e.classList.contains('tw'))return;if(e.closest('.side')&&!e.classList.contains('side')&&e.closest('.nav'))return;const r=e.getBoundingClientRect();if(r.width&&(r.right>391||r.left<-1))bad++});document.title='OVERFLOW='+bad}</script></body>
